@@ -1315,12 +1315,14 @@
       {
           "img": "images/items/settings/MissionsOff.png",
           "name": "Mission Checks - Level Completion",
-          "codes": "Missions,MissionsOff"
+          "codes": "Missions,MissionsOff",
+          "inherit_codes": false
       },
       {
         "img": "images/items/settings/MissionsOn.png",
         "name": "Mission Checks - All On",
-        "codes": "Missions,MissionsOn"
+        "codes": "Missions,MissionsOn",
+          "inherit_codes": false
       }
     ]
   },

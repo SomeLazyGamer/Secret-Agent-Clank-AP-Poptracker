@@ -1590,73 +1590,81 @@
               ]
           },
           {
-              "name": "Prision Planet",
+              "name": "Prison Planet",
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
               "sections": [
                   {
-                      "name": "Max-Security Cells: Life in Prison Mission",
+                      "name": "Max-Security Cells - Life in Prison Mission",
                       "ref": "Ratchet/Max-Security Cells/Life in Prison Mission"
                   },
                   {
-                      "name": "Max-Security Cells: Consecutive Life Sentences Mission",
+                      "name": "Max-Security Cells - Mission Complete",
+                      "ref": "Ratchet/Max-Security Cells/Mission Complete"
+                  },
+                  {
+                      "name": "Max-Security Cells - Consecutive Life Sentences Mission",
                       "ref": "Ratchet/Max-Security Cells/Consecutive Life Sentences Mission"
                   },
                   {
-                      "name": "Max-Security Cells: Enter Cutscene",
+                      "name": "Max-Security Cells - Enter Cutscene",
                       "ref": "Ratchet/Max-Security Cells/Enter Cutscene"
                   },
                   {
-                      "name": "Max-Security Cells: Karmic Beatdown",
+                      "name": "Max-Security Cells - Karmic Beatdown",
                       "ref": "Ratchet/Max-Security Cells/Karmic Beatdown"
                   },
                   {
-                      "name": "Max-Security Cells: No Shelter",
+                      "name": "Max-Security Cells - No Shelter",
                       "ref": "Ratchet/Max-Security Cells/No Shelter"
                   },
                   {
-                      "name": "Max-Security Cells: Past Due",
+                      "name": "Max-Security Cells - Past Due",
                       "ref": "Ratchet/Max-Security Cells/Past Due"
                   },
                   {
-                      "name": "Max-Security Cells: Speak Softly And...",
+                      "name": "Max-Security Cells - Speak Softly And...",
                       "ref": "Ratchet/Max-Security Cells/Speak Softly And..."
                   },
                   {
-                      "name": "Max-Security Cells: Mega Challenge: Cellblock",
+                      "name": "Max-Security Cells - Mega Challenge: Cellblock",
                       "ref": "Ratchet/Max-Security Cells/Mega Challenge: Cellblock"
                   },
                   {
-                      "name": "Max-Security Cells: Agency Vendor: Titan Shard Cannon - 200,000",
+                      "name": "Max-Security Cells - Agency Vendor: Titan Shard Cannon - 200,000",
                       "ref": "Ratchet/Max-Security Cells/Agency Vendor: Titan Shard Cannon - 200,000"
                   },
                   {
-                      "name": "Max-Security Cells: Agency Vendor: Titan Marauder - 200,000",
+                      "name": "Max-Security Cells - Agency Vendor: Titan Marauder - 200,000",
                       "ref": "Ratchet/Max-Security Cells/Agency Vendor: Titan Marauder - 200,000"
                   },
                   {
-                      "name": "Max-Security Cells: Shard Gun Pickup",
+                      "name": "Max-Security Cells - Shard Gun Pickup",
                       "ref": "Ratchet/Max-Security Cells/Shard Gun Pickup"
                   },
                   {
-                      "name": "Max-Security Cells: Walloper Pickup",
+                      "name": "Max-Security Cells - Walloper Pickup",
                       "ref": "Ratchet/Max-Security Cells/Walloper Pickup"
                   },
                   {
-                      "name": "Max-Security Cells: T-Bolt: Complete Mega Challenge: Cellblock",
+                      "name": "Max-Security Cells - T-Bolt: Complete Mega Challenge: Cellblock",
                       "ref": "Ratchet/Max-Security Cells/T-Bolt: Complete Mega Challenge: Cellblock"
                   },
                   {
-                      "name": "Max-Security Cells: (SP) Stainless Steel: Take no damage during the Mega Challenge.",
+                      "name": "Max-Security Cells - (SP) Stainless Steel: Take no damage during the Mega Challenge.",
                       "ref": "Ratchet/Max-Security Cells/(SP) Stainless Steel: Take no damage during the Mega Challenge."
                   },
                   {
-                      "name": "Max-Security Cells: (SP) Playing With Fire: Kill 5 enemies by running them into Lizard Thug Molotov cocktails.",
+                      "name": "Max-Security Cells - (SP) Playing With Fire: Kill 5 enemies by running them into Lizard Thug Molotov cocktails.",
                       "ref": "Ratchet/Max-Security Cells/(SP) Playing With Fire: Kill 5 enemies by running them into Lizard Thug Molotov cocktails."
                   },
                   {
                       "name": "The Mess Hall - No Time for Seconds Mission",
                       "ref": "Ratchet/The Mess Hall/No Time for Seconds Mission"
+                  },
+                  {
+                      "name": "The Mess Hall - Mission Complete",
+                      "ref": "Ratchet/The Mess Hall/Mission Complete"
                   },
                   {
                       "name": "The Mess Hall - The Lunch Menu Forever Mission",
@@ -1703,6 +1711,10 @@
                       "ref": "Ratchet/The Exercise Yard/And the Password is ... Mission"
                   },
                   {
+                      "name": "The Exercise Yard - Mission Complete",
+                      "ref": "Ratchet/The Exercise Yard/Mission Complete"
+                  },
+                  {
                       "name": "The Exercise Yard - Fight for Slim Mission",
                       "ref": "Ratchet/The Exercise Yard/Fight for Slim Mission"
                   },
@@ -1745,6 +1757,10 @@
                   {
                       "name": "The Showers - Plumbing Troubles Mission",
                       "ref": "Ratchet/The Showers/Plumbing Troubles Mission"
+                  },
+                  {
+                      "name": "The Showers - Mission Complete",
+                      "ref": "Ratchet/The Showers/Mission Complete"
                   },
                   {
                       "name": "The Showers - Rub-a-Dub Death Mission",
@@ -1793,6 +1809,10 @@
                   {
                       "name": "Prison Breakout! - The Great Escape Mission",
                       "ref": "Ratchet/Prison Breakout!/The Great Escape Mission"
+                  },
+                  {
+                      "name": "Prison Breakout! - Mission Complete",
+                      "ref": "Ratchet/Prison Breakout!/Mission Complete"
                   },
                   {
                       "name": "Prison Breakout! - And Now... Justice for All Mission",
@@ -1868,6 +1888,10 @@
                   {
                       "name": "Boltaire Museum - Not The Guided Tour Mission",
                       "ref": "Boltaire Museum/Not The Guided Tour/Mission Complete"
+                  },
+                  {
+                      "name": "Boltaire Museum - Mission Complete",
+                      "ref": "Boltaire Museum/Boltaire Museum/Mission Complete"
                   },
                   {
                       "name": "Boltaire Museum - Enter Cutscene",
@@ -1994,6 +2018,10 @@
                       "ref": "Boltaire Gem Wing/The Night Fox/Mission Complete"
                   },
                   {
+                      "name": "Boltaire Gem Wing - Mission Complete",
+                      "ref": "Boltaire Gem Wing/Boltaire Gem Wing/Mission Complete"
+                  },
+                  {
                       "name": "Boltaire Gem Wing - Complete Case Cutscene",
                       "ref": "Boltaire Gem Wing/Complete Case Cutscene/\"Mind your own beeswax.\""
                   },
@@ -2029,8 +2057,8 @@
                       "ref": "Rooftop Deathtrap/Free Agent Clank!/Mission Complete"
                   },
                   {
-                      "name": "Rooftop Deathtrap - The Halls of Asyanica Mission",
-                      "ref": "Rooftop Deathtrap/The Halls of Asyanica/Mission Complete"
+                      "name": "Rooftop Deathtrap - Mission Complete",
+                      "ref": "Rooftop Deathtrap/Rooftop Deathtrap/Mission Complete"
                   },
                   {
                       "name": "Rooftop Deathtrap - Enter Cutscene",
@@ -2063,6 +2091,10 @@
                   {
                       "name": "Asyanica Rooftops -  Number Woo works for... Mission",
                       "ref": "Asyanica Rooftops/Number Woo works for.../Mission Complete"
+                  },
+                  {
+                      "name": "Asyanica Rooftops -  Mission Complete",
+                      "ref": "Asyanica Rooftops/Asyanica Rooftops/Mission Complete"
                   },
                   {
                       "name": "Asyanica Rooftops -  Agency Vendor: Proto Wrist Mortar - 400,000",
@@ -2177,6 +2209,10 @@
                       "ref": "Qwark/Larger Than Life/Qwarkography, Ch. 1 Mission"
                   },
                   {
+                      "name": "Larger Than Life - Mission Complete",
+                      "ref": "Qwark/Larger Than Life/Mission Complete"
+                  },
+                  {
                       "name": "Larger Than Life - Enter Cutscene",
                       "ref": "Qwark/Larger Than Life/Enter Cutscene"
                   },
@@ -2216,6 +2252,10 @@
                       "ref": "Countess's Villa/Tango of 100 Sorrows/Mission Complete"
                   },
                   {
+                      "name": "Countess's Villa - Mission Complete",
+                      "ref": "Countess's Villa/Countess's Villa/Mission Complete"
+                  },
+                  {
                       "name": "Countess's Villa - Enter The Mansion",
                       "ref": "Countess's Villa/Enter The Mansion/\"I've been told I've been light on my feet.\""
                   },
@@ -2230,6 +2270,10 @@
                   {
                       "name": "Ski Slopes - Black Diamond of Doom! Mission",
                       "ref": "Special Missions/Glaciara, Ski Slopes/Black Diamond of Doom! Mission"
+                  },
+                  {
+                      "name": "Ski Slopes - Mission Complete",
+                      "ref": "Special Missions/Glaciara, Ski Slopes/Mission Complete"
                   },
                   {
                       "name": "Ski Slopes - Pro Boarding Mission",
@@ -2281,6 +2325,10 @@
                   {
                       "name": "Azcotal Alley - All the Kingpin's Men Mission",
                       "ref": "Azcotal Alley/All the Kingpin's Men/Mission Complete"
+                  },
+                  {
+                      "name": "Azcotal Alley - Mission Complete",
+                      "ref": "Azcotal Alley/Azcotal Alley/Mission Complete"
                   },
                   {
                       "name": "Azcotal Alley - Enter Cutscene",
@@ -2403,6 +2451,10 @@
                       "ref": "Gondola Ascent/Get a Lift/Mission Complete"
                   },
                   {
+                      "name": "Gondola Ascent - Mission Complete",
+                      "ref": "Gondola Ascent/Gondola Ascent/Mission Complete"
+                  },
+                  {
                       "name": "Gondola Ascent - Finish Gondola Cutscene",
                       "ref": "Gondola Ascent/Finish Gondola Cutscene/\"My shoe is untied!\""
                   },
@@ -2464,6 +2516,10 @@
                   {
                       "name": "High-Rollers Casino - Paradise Exploited Mission",
                       "ref": "High-Rollers Casino/Paradise Exploited/Mission Complete"
+                  },
+                  {
+                      "name": "High-Rollers Casino - Mission Complete",
+                      "ref": "High-Rollers Casino/High-Rollers Casino/Mission Complete"
                   },
                   {
                       "name": "High-Rollers Casino - Enter Cutscene",
@@ -2558,6 +2614,10 @@
                       "ref": "Special Missions/High Stakes Room/High Risk vs. High Stakes Mission"
                   },
                   {
+                      "name": "High Stakes Room - Mission Complet",
+                      "ref": "Special Missions/High Stakes Room/Mission Complete"
+                  },
+                  {
                       "name": "High Stakes Room - (SP) Lucky Sevens: Complete the timing segment with 77,700 points.",
                       "ref": "Special Missions/High Stakes Room/(SP) Lucky Sevens: Complete the timing segment with 77,700 points."
                   },
@@ -2587,6 +2647,10 @@
                   {
                       "name": "Venantonio Labs - Out of the Frying Pan Mission",
                       "ref": "Venantonio Labs/Out of the Frying Pan/Mission Complete"
+                  },
+                  {
+                      "name": "Venantonio Labs - Mission Complete",
+                      "ref": "Venantonio Labs/Venantonio Labs/Mission Complete"
                   },
                   {
                       "name": "Venantonio Labs - Enter Cutscene",
@@ -2713,6 +2777,10 @@
                       "ref": "Special Missions/Venantonio Canals/Danger off Starboard! Mission"
                   },
                   {
+                      "name": "Venantonio Canals - Mission Complete",
+                      "ref": "Special Missions/Venantonio Canals/Mission Complete"
+                  },
+                  {
                       "name": "Venantonio Canals - Power Jet Boating Mission",
                       "ref": "Special Missions/Venantonio Canals/Power Jet Boating Mission"
                   },
@@ -2751,6 +2819,10 @@
                   {
                       "name": "Madam Butterqwark - Qwarkography, Ch. 3 Mission",
                       "ref": "Qwark/Madam Butterqwark/Qwarkography, Ch. 3 Mission"
+                  },
+                  {
+                      "name": "Madam Butterqwark - Mission Complete",
+                      "ref": "Qwark/Madam Butterqwark/Mission Complete"
                   },
                   {
                       "name": "Madam Butterqwark - Enter Cutscene",
@@ -2794,6 +2866,10 @@
                   {
                       "name": "Galactic Bolt Reserve - The Big Heist Mission",
                       "ref": "Galactic Bolt Reserve/The Big Heist/Mission Complete"
+                  },
+                  {
+                      "name": "Galactic Bolt Reserve - Mission Complete",
+                      "ref": "Galactic Bolt Reserve/Galactic Bolt Reserve/Mission Complete"
                   },
                   {
                       "name": "Galactic Bolt Reserve - Enter Cutscene",
@@ -2892,6 +2968,10 @@
                       "ref": "Inside the A-Eye/Payback's a Punch/Mission Complete"
                   },
                   {
+                      "name": "Inside the A-Eye - Mission Complete",
+                      "ref": "Inside the A-Eye/Inside the A-Eye/Mission Complete"
+                  },
+                  {
                       "name": "Inside the A-Eye - Mye Mynde is Going... Mission",
                       "ref": "Inside the A-Eye/Mye Mynde is Going.../Mission Complete"
                   },
@@ -2941,6 +3021,10 @@
                   {
                       "name": "Spaceship Graveyard - Tracking the Kingpin Mission",
                       "ref": "Spaceship Graveyard/Tracking the Kingpin/Mission Complete"
+                  },
+                  {
+                      "name": "Spaceship Graveyard - Mission Complete",
+                      "ref": "Spaceship Graveyard/Spaceship Graveyard/Mission Complete"
                   },
                   {
                       "name": "Spaceship Graveyard - Complete Cutscene",
@@ -3039,6 +3123,10 @@
                       "ref": "Saint Qwark/Qwarkography, Ch. 4/Mission Complete"
                   },
                   {
+                      "name": "Saint Qwark - Mission Complete",
+                      "ref": "Saint Qwark/Saint Qwark/Mission Complete"
+                  },
+                  {
                       "name": "Saint Qwark - Enter Cutscene",
                       "ref": "Saint Qwark/Enter Cutscene/\"Space nuns, AND orphans.\""
                   },
@@ -3057,6 +3145,10 @@
                   {
                       "name": "The Quasar Fields - Escape the Kudzu Mission",
                       "ref": "Special Missions/The Quasar Fields/Escape the Kudzu Mission"
+                  },
+                  {
+                      "name": "The Quasar Fields - Mission Complete",
+                      "ref": "Special Missions/The Quasar Fields/Mission Complete"
                   },
                   {
                       "name": "The Quasar Fields - (SP) Min Maxing: Score 825 points in the Giant Clank level (1300 in Callenge Mode).",
@@ -3088,6 +3180,10 @@
                   {
                       "name": "Dam's Edge - Follow That Car Mission",
                       "ref": "Special Missions/Dam's Edge, Hydrano/Follow That Car Mission"
+                  },
+                  {
+                      "name": "Dam's Edge - Mission Complete",
+                      "ref": "Special Missions/Dam's Edge, Hydrano/Mission Complete"
                   },
                   {
                       "name": "Dam's Edge - The Drift King Mission",
@@ -3134,6 +3230,10 @@
                       "ref": "Qwark/A Fiction Full of Dollars/Qwarkography, Ch. 5 Mission"
                   },
                   {
+                      "name": "A Fiction Full of Dollars - Mission Complete",
+                      "ref": "Qwark/A Fiction Full of Dollars/Mission Complete"
+                  },
+                  {
                       "name": "A Fiction Full of Dollars - Enter Cutscene",
                       "ref": "Qwark/A Fiction Full of Dollars/Enter Cutscene"
                   },
@@ -3154,8 +3254,12 @@
                       "ref": "Bulkhead Lock/Underwater Base/Mission Complete"
                   },
                   {
-                      "name": "Bulkhead Lock - Locked Door Mission ",
+                      "name": "Bulkhead Lock - Locked Door Mission",
                       "ref": "Bulkhead Lock/Gadgebot Challenges/Locked Door Mission"
+                  },
+                  {
+                      "name": "Bulkhead Lock - Mission Complete",
+                      "ref": "Bulkhead Lock/Gadgebot Challenges/Mission Complete"
                   },
                   {
                       "name": "Bulkhead Lock - Insult to Injury Mission",
@@ -3180,6 +3284,10 @@
                   {
                       "name": "Underwater Bunker - Clank Under Glass Mission",
                       "ref": "Underwater Bunker/Clank Under Glass/Mission Complete"
+                  },
+                  {
+                      "name": "Underwater Bunker - Mission Complete",
+                      "ref": "Underwater Bunker/Underwater Bunker/Mission Complete"
                   },
                   {
                       "name": "Underwater Bunker - T-Bolt: Omni-Key Room Before End of Level",
@@ -3252,6 +3360,10 @@
                   {
                       "name": "Klunk's Lair - All the Marbles Mission",
                       "ref": "Clank/Klunk's Lair/All the Marbles Mission"
+                  },
+                  {
+                      "name": "Klunk's Lair - Mission Complete",
+                      "ref": "Clank/Klunk's Lair/Mission Complete"
                   },
                   {
                       "name": "Klunk's Lair - Enter Cutscene",
@@ -3543,7 +3655,7 @@
               ]
           },
           {
-              "name": "Goal: Ratchet Prision Escape",
+              "name": "Goal: Ratchet Prison Escape",
               "visibility_rules": [ "GoalRatchet","GoalPick, PickRatchet" ],
               "access_rules": [  "{}"  ],
               "chest_unopened_img": "images/Question.png",
@@ -4675,6 +4787,12 @@
               "sections": [
                   {
                       "name": "Life in Prison Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -4766,6 +4884,12 @@
               "sections": [
                   {
                       "name": "No Time for Seconds Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -4834,6 +4958,12 @@
               "sections": [
                   {
                       "name": "And the Password is ... Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -4902,6 +5032,12 @@
               "sections": [
                   {
                       "name": "Plumbing Troubles Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -4976,6 +5112,12 @@
               "sections": [
                   {
                       "name": "The Great Escape Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -5687,6 +5829,7 @@
                   },
                   {
                       "name": "Clank Nanotech Level 65",
+                      "visibility_rules": [ "NGP1" ],
                       "access_rules": [ "ProgChallOff, NanoClank:5", "ProgChallOn, ProgNG, NanoClank:5" ],
                       "item_count": 1
                   }
@@ -5831,6 +5974,10 @@
                   {
                       "name": "Not The Guided Tour Mission",
                       "ref": "Boltaire Museum/Not The Guided Tour/Mission Complete"
+                  },
+                  {
+                      "name": "Mission Complete",
+                      "ref": "Boltaire Museum/Boltaire Museum/Mission Complete"
                   },
                   {
                       "name": "Enter Cutscene",
@@ -5991,6 +6138,10 @@
                   {
                       "name": "Number Woo works for... Mission",
                       "ref": "Asyanica Rooftops/Number Woo works for.../Mission Complete"
+                  },
+                  {
+                      "name": "Mission Complete",
+                      "ref": "Asyanica Rooftops/Asyanica Rooftops/Mission Complete"
                   },
                   {
                       "name": "Agency Vendor: Proto Wrist Mortar - 400,000",
@@ -6155,6 +6306,10 @@
                       "ref": "Azcotal Alley/All the Kingpin's Men/Mission Complete"
                   },
                   {
+                      "name": "Mission Complete",
+                      "ref": "Azcotal Alley/Azcotal Alley/Mission Complete"
+                  },
+                  {
                       "name": "Enter Cutscene",
                       "ref": "Azcotal Alley/Enter Cutscene/\"Bingo.\""
                   },
@@ -6311,6 +6466,10 @@
                       "ref": "Gondola Ascent/Get a Lift/Mission Complete"
                   },
                   {
+                      "name": "Mission Complete",
+                      "ref": "Gondola Ascent/Gondola Ascent/Mission Complete"
+                  },
+                  {
                       "name": "Finish Gondola Cutscene",
                       "ref": "Gondola Ascent/Finish Gondola Cutscene/\"My shoe is untied!\""
                   },
@@ -6357,6 +6516,10 @@
                   {
                       "name": "Paradise Exploited Mission",
                       "ref": "High-Rollers Casino/Paradise Exploited/Mission Complete"
+                  },
+                  {
+                      "name": "Mission Complete",
+                      "ref": "High-Rollers Casino/High-Rollers Casino/Mission Complete"
                   },
                   {
                       "name": "Enter Cutscene",
@@ -6489,6 +6652,10 @@
                   {
                       "name": "Out of the Frying Pan Mission",
                       "ref": "Venantonio Labs/Out of the Frying Pan/Mission Complete"
+                  },
+                  {
+                      "name": "Mission Complete",
+                      "ref": "Venantonio Labs/Venantonio Labs/Mission Complete"
                   },
                   {
                       "name": "Enter Cutscene",
@@ -6665,6 +6832,10 @@
                       "ref": "Galactic Bolt Reserve/The Big Heist/Mission Complete"
                   },
                   {
+                      "name": "Mission Complete",
+                      "ref": "Galactic Bolt Reserve/Galactic Bolt Reserve/Mission Complete"
+                  },
+                  {
                       "name": "Enter Cutscene",
                       "ref": "Galactic Bolt Reserve/Enter Cutscene/\"Security here is extremely tight.\""
                   },
@@ -6805,6 +6976,10 @@
                   {
                       "name": "Tracking the Kingpin Mission",
                       "ref": "Spaceship Graveyard/Tracking the Kingpin/Mission Complete"
+                  },
+                  {
+                      "name": "Mission Complete",
+                      "ref": "Spaceship Graveyard/Spaceship Graveyard/Mission Complete"
                   },
                   {
                       "name": "Complete Cutscene",
@@ -6949,6 +7124,10 @@
                       "ref": "Underwater Bunker/Clank Under Glass/Mission Complete"
                   },
                   {
+                      "name": "Mission Complete",
+                      "ref": "Underwater Bunker/Underwater Bunker/Mission Complete"
+                  },
+                  {
                       "name": "T-Bolt: Omni-Key Room Before End of Level",
                       "ref": "Underwater Bunker/Omni-Key Room Before End of Level/T-Bolt"
                   },
@@ -7064,6 +7243,12 @@
               "sections": [
                   {
                       "name": "All the Marbles Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -7128,6 +7313,10 @@
                       "ref": "Rooftop Deathtrap/Free Agent Clank!/Mission Complete"
                   },
                   {
+                      "name": "Mission Complete",
+                      "ref": "Rooftop Deathtrap/Rooftop Deathtrap/Mission Complete"
+                  },
+                  {
                       "name": "The Halls of Asyanica Mission",
                       "ref": "Rooftop Deathtrap/The Halls of Asyanica/Mission Complete"
                   },
@@ -7177,6 +7366,10 @@
                   {
                       "name": "Payback's a Punch Mission",
                       "ref": "Inside the A-Eye/Payback's a Punch/Mission Complete"
+                  },
+                  {
+                      "name": "Mission Complete",
+                      "ref": "Inside the A-Eye/Inside the A-Eye/Mission Complete"
                   },
                   {
                       "name": "Mye Mynde is Going... Mission",
@@ -7234,6 +7427,10 @@
                       "ref": "Bulkhead Lock/Gadgebot Challenges/Locked Door Mission"
                   },
                   {
+                      "name": "Mission Complete",
+                      "ref": "Bulkhead Lock/Bulkhead Lock/Mission Complete"
+                  },
+                  {
                       "name": "Insult to Injury Mission",
                       "ref": "Bulkhead Lock/Gadgebot Challenges/Insult to Injury Mission"
                   },
@@ -7277,6 +7474,12 @@
               "sections": [
                   {
                       "name": "Qwarkography, Ch. 1 Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -7326,6 +7529,12 @@
               "sections": [
                   {
                       "name": "Qwarkography, The Gamblin' Years Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -7366,6 +7575,12 @@
               "sections": [
                   {
                       "name": "Qwarkography, Ch. 3 Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -7417,6 +7632,10 @@
                       "ref": "Saint Qwark/Qwarkography, Ch. 4/Mission Complete"
                   },
                   {
+                      "name": "Mission Complete",
+                      "ref": "Saint Qwark/Saint Qwark/Mission Complete"
+                  },
+                  {
                       "name": "Enter Cutscene",
                       "ref": "Saint Qwark/Enter Cutscene/\"Space nuns, AND orphans.\""
                   },
@@ -7450,6 +7669,12 @@
               "sections": [
                   {
                       "name": "Qwarkography, Ch. 5 Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -7502,6 +7727,10 @@
                       "ref": "Boltaire Gem Wing/The Night Fox/Mission Complete"
                   },
                   {
+                      "name": "Mission Complete",
+                      "ref": "Boltaire Gem Wing/Boltaire Gem Wing/Mission Complete"
+                  },
+                  {
                       "name": "Complete Case Cutscene",
                       "ref": "Boltaire Gem Wing/Complete Case Cutscene/\"Mind your own beeswax.\""
                   },
@@ -7533,6 +7762,10 @@
                       "ref": "Countess's Villa/Tango of 100 Sorrows/Mission Complete"
                   },
                   {
+                      "name": "Mission Complete",
+                      "ref": "Countess's Villa/Countess's Villa/Mission Complete"
+                  },
+                  {
                       "name": "Enter The Mansion",
                       "ref": "Countess's Villa/Enter The Mansion/\"I've been told I've been light on my feet.\""
                   },
@@ -7562,6 +7795,12 @@
               "sections": [
                   {
                       "name": "Black Diamond of Doom! Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -7620,6 +7859,12 @@
               "sections": [
                   {
                       "name": "High Risk vs. High Stakes Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -7652,6 +7897,12 @@
               "sections": [
                   {
                       "name": "Danger off Starboard! Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -7723,6 +7974,12 @@
               "sections": [
                   {
                       "name": "Escape the Kudzu Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -7760,6 +8017,12 @@
                   },
                   {
                       "name": "Follow That Car Mission",
+              "visibility_rules": [ "MissionsOn" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
                       "item_count": 1
                   },
                   {
@@ -8049,6 +8312,28 @@
           },
           {
               "name": "Not The Guided Tour",
+              "visibility_rules": [ "MissionsOn" ],
+              "access_rules": [ "Boots, Blackout" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Boltaire 2",
+                      "x": "87",
+                      "y": "70",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Boltaire Museum",
+              "visibility_rules": [ "MissionsOff" ],
               "access_rules": [ "Boots, Blackout" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
@@ -8325,6 +8610,28 @@
           },
           {
               "name": "Number Woo works for...",
+              "visibility_rules": [ "MissionsOn" ],
+              "access_rules": [ "Boots, Tiearang, Omnikey" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Asyanica Rooftops",
+                      "x": "365",
+                      "y": "467",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Asyanica Rooftops",
+              "visibility_rules": [ "MissionsOff" ],
               "access_rules": [ "Boots, Tiearang, Omnikey" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
@@ -8661,6 +8968,27 @@
           },
           {
               "name": "All the Kingpin's Men",
+              "visibility_rules": [ "MissionsOn" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Azcotal Alley",
+                      "x": "266",
+                      "y": "37",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Azcotal Alley",
+              "visibility_rules": [ "MissionsOff" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
               "sections": [
@@ -8889,6 +9217,28 @@
           },
           {
               "name": "Get a Lift",
+              "visibility_rules": [ "MissionsOn" ],
+              "access_rules": [ "Boots, Tangle, Omnikey" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Gondola Ascent",
+                      "x": "437",
+                      "y": "123",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Gondola Ascent",
+              "visibility_rules": [ "MissionsOff" ],
               "access_rules": [ "Boots, Tangle, Omnikey" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
@@ -8952,7 +9302,7 @@
           },
           {
               "name": "Leviticus' Secret",
-              "access_rules": [ "Boots, Shades" ],
+              "access_rules": [ "Boots, Tangle, Shades" ],
               "visibility_rules": [ "KeyCodeOn" ],
               "chest_opened_img": "images/complete.png",
               "chest_unopened_img": "images/codes.png",
@@ -9135,6 +9485,28 @@
           },
           {
               "name": "Paradise Exploited",
+              "visibility_rules": [ "MissionsOn" ],
+              "access_rules": [ "Monocle, Cufflink" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "High-Rollers Casino",
+                      "x": "496",
+                      "y": "19",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "High-Rollers Casino",
+              "visibility_rules": [ "MissionsOff" ],
               "access_rules": [ "Monocle, Cufflink" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
@@ -9155,7 +9527,7 @@
           },
           {
               "name": "Omni-Key Room After Bar",
-              "access_rules": [ "Monocle. Omnikey" ],
+              "access_rules": [ "Monocle, Omnikey" ],
               "chest_unopened_img": "images/bolt.png",
               "chest_opened_img": "images/complete.png",
               "sections": [
@@ -9196,7 +9568,7 @@
           },
           {
               "name": "Colin's Secret",
-              "access_rules": [ "Monocle, Shades" ],
+              "access_rules": [ "Shades" ],
               "visibility_rules": [ "KeyCodeOn" ],
               "chest_opened_img": "images/complete.png",
               "chest_unopened_img": "images/codes.png",
@@ -9409,6 +9781,28 @@
           },
           {
               "name": "Out of the Frying Pan",
+              "visibility_rules": [ "MissionsOn" ],
+              "access_rules": [ "Cufflink, Omnikey, Blowtorch, Boots" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Venantonio Labs",
+                      "x": "224",
+                      "y": "57",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Venantonio Labs",
+              "visibility_rules": [ "MissionsOff" ],
               "access_rules": [ "Cufflink, Omnikey, Blowtorch, Boots" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
@@ -9674,6 +10068,28 @@
           },
           {
               "name": "The Big Heist",
+              "visibility_rules": [ "MissionsOn" ],
+              "access_rules": [ "Cufflink, Tiearang, Boots, Omnikey, Monocle" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Galactic Bolt Reserve",
+                      "x": "482",
+                      "y": "95",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Galactic Bolt Reserve",
+              "visibility_rules": [ "MissionsOff" ],
               "access_rules": [ "Cufflink, Tiearang, Boots, Omnikey, Monocle" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
@@ -9916,6 +10332,28 @@
           },
           {
               "name": "Tracking the Kingpin",
+              "visibility_rules": [ "MissionsOn" ],
+              "access_rules": [ "Boots, Omnikey, Tangle, Tiearang","Boots, Omnikey, Tangle, Cufflink","Boots, Omnikey, Tangle, Umbrella" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Spaceship Graveyard",
+                      "x": "166",
+                      "y": "15",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Spaceship Graveyard",
+              "visibility_rules": [ "MissionsOff" ],
               "access_rules": [ "Boots, Omnikey, Tangle, Tiearang","Boots, Omnikey, Tangle, Cufflink","Boots, Omnikey, Tangle, Umbrella" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
@@ -10149,6 +10587,28 @@
       "children": [
           {
               "name": "Clank Under Glass",
+              "visibility_rules": [ "MissionsOn" ],
+              "access_rules": [ "Boots, Omnikey, Tiearang, Blowtorch","Boots, Omnikey, Tiearang, Blackout" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Underwater Bunker",
+                      "x": "358",
+                      "y": "174",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Underwater Bunker",
+              "visibility_rules": [ "MissionsOff" ],
               "access_rules": [ "Boots, Omnikey, Tiearang, Blowtorch","Boots, Omnikey, Tiearang, Blackout" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
@@ -10406,6 +10866,27 @@
           },
           {
               "name": "Free Agent Clank!",
+              "visibility_rules": [ "MissionsOn" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Rooftop Deathtrap",
+                      "x": "237",
+                      "y": "253",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Rooftop Deathtrap",
+              "visibility_rules": [ "MissionsOff" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
               "sections": [
@@ -10531,6 +11012,27 @@
       "children": [
           {
               "name": "Payback's a Punch",
+              "visibility_rules": [ "MissionsOn" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Inside the A-Eye",
+                      "x": "407",
+                      "y": "321",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Inside the A-Eye",
+              "visibility_rules": [ "MissionsOff" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
               "sections": [
@@ -10717,6 +11219,7 @@
       "children": [
           {
               "name": "Underwater Base",
+              "visibility_rules": [ "MissionsOn" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
               "sections": [
@@ -10760,11 +11263,17 @@
               "chest_opened_img": "images/complete.png",
               "sections": [
                   {
-                      "name": "Knockin' on Klunk's Door",
+                      "name": "Locked Door Mission",
+              "visibility_rules": [ "MissionsOn" ],
                       "item_count": 1
                   },
                   {
-                      "name": "Locked Door Mission",
+                      "name": "Mission Complete",
+              "visibility_rules": [ "MissionsOff" ],
+                      "item_count": 1
+                  },
+                  {
+                      "name": "Knockin' on Klunk's Door",
                       "item_count": 1
                   },
                   {
@@ -10837,6 +11346,27 @@
           },
           {
               "name": "Qwarkography, Ch. 4",
+              "visibility_rules": [ "MissionsOn" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Saint Qwark",
+                      "x": "256",
+                      "y": "241",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Saint Qwark",
+              "visibility_rules": [ "MissionsOff" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
               "sections": [
@@ -10925,6 +11455,27 @@
       "children": [
           {
               "name": "The Night Fox",
+              "visibility_rules": [ "MissionsOn" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Boltaire Gem Wing",
+                      "x": "30",
+                      "y": "123",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Boltaire Gem Wing",
+              "visibility_rules": [ "MissionsOff" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
               "sections": [
@@ -11031,6 +11582,27 @@
           },
           {
               "name": "Tango of 100 Sorrows",
+              "visibility_rules": [ "MissionsOn" ],
+              "chest_unopened_img": "images/Question.png",
+              "chest_opened_img": "images/complete.png",
+              "sections": [
+                  {
+                      "name": "Mission Complete",
+                      "item_count": 1
+                  }
+              ],
+              "map_locations": [
+                  {
+                      "map": "Countess's Villa",
+                      "x": "334",
+                      "y": "400",
+                      "size": 14
+                  }
+              ]
+          },
+          {
+              "name": "Countess's Villa",
+              "visibility_rules": [ "MissionsOff" ],
               "chest_unopened_img": "images/Question.png",
               "chest_opened_img": "images/complete.png",
               "sections": [
