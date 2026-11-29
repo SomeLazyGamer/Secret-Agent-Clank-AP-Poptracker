@@ -1,6 +1,12 @@
 {
 	"versions": [
 		{
+			"package_version": "1.1.2",
+			"download_url": "https://github.com/SomeLazyGamer/Secret-Agent-Clank-AP-Poptracker/releases/download/1.1.2/SAC_Tracker_SLG_1.1.2.zip",
+			"sha256": "fc0f0896871b5796562a0499cadbd565cd2d8df033fb641db795bec2f2e5b917",
+			"changelog": ["Case Complete Locations & more bug fixes"]
+		},
+		{
 			"package_version": "1.1.1",
 			"download_url": "https://github.com/SomeLazyGamer/Secret-Agent-Clank-AP-Poptracker/releases/download/1.1.1/SAC_Tracker_SLG_1.1.1.zip",
 			"sha256": "844638eb8a54e0711dd3ed819bd5bbd2a72448d842a948c08ed13b1ce0363ba8",
